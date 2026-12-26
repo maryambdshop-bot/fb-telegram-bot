@@ -8,7 +8,7 @@ TELEGRAM_BOT_TOKEN = "9088211443:AAFq8h5eQj9iYpENY8DCHvIvd0ZhfF2I6OA"
 TELEGRAM_CHAT_ID = "5510061357"
 
 # ===== ফেসবুক সেটআপ (এখনই পরিবর্তন করার দরকার নেই) =====
-PAGE_ACCESS_TOKEN = "temporary_token"
+PAGE_ACCESS_TOKEN = "EAAje3Dtm4SMBTXrZCXwpYGsdJ27EdPP05L1ZBO73fvZCWp5CFyEZCnZAnTjgSW45X53VA1OwbGZBNO2ZBWeBpgoZCk5aD1MSZCRXqwj6RJ2ETzvv8QFo6nsUiOErjy5ZAujkY7U3vpUuWeETq5h5HBBhqub0YLbuyQwLYzLYrZCU7nsbPb3vLqbN2jlt77APzIn2bjvtUn2mZA6xFkrcTfOfiM9JIB5vjd00mtWZBy2aM3tV2y4wOtGZC1p0BZBMFymZAxBIZBvaKxM3mxNx0Clve4PZBmBsJZCtEykfZCZB2fpOBzAZDZD"
 VERIFY_TOKEN = "ami_nije_ekta_token_dilam_12345" 
 
 @app.route('/webhook', methods=['GET'])
